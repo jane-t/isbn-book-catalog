@@ -1,0 +1,9 @@
+{
+  "id": "isbn-book-catalog",
+  "name": "ISBN Book Catalog",
+  "version": "2.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Create book notes from ISBN using Open Library and Google Books APIs, with cover download, author pages, and customisable templates.",
+  "author": "Jane Taubman",
+  "main": "main.js"
+}

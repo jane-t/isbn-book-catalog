@@ -1,0 +1,17 @@
+# Personal vault settings written by Obsidian — not part of the plugin
+data.json
+
+# Local backup archive
+Archive.zip
+
+# Developer/AI working notes (remove this line to publish them)
+claude.md
+CLAUDE.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Claude Code local settings
+.claude/
